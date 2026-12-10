@@ -48,7 +48,43 @@
 
 /////Q9/////
 
+// let color = ["black", "blue", "green"]
 
+// console.log(color[0]);
 
-/////Q10/////
+///a///
 
+// let _color = ["black", "blue", "green"]
+// let userColor = prompt("enter your color")
+
+// _color.unshift(userColor)
+// console.log("update Array: " + _color);
+
+///b///
+
+// let color = ["black", "blue", "green"]
+// let _userColor = prompt("enter your color")
+
+// color.push(_userColor)
+// console.log("update Array: " + color);
+
+///c///
+
+// let _color = ["black", "blue", "green"]
+// _color.unshift("gray" , "yallow")
+
+// console.log("update Array: " + _color);
+
+///d///
+
+// let _color = ["black", "blue", "green"]
+// _color.shift(0)
+
+// console.log("update Array: " + _color);
+
+///e///
+
+// let _color = ["black", "blue", "green"]
+// _color.pop(0)
+
+// console.log("update Array: " + _color);
